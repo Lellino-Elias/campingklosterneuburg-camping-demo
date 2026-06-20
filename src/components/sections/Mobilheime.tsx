@@ -32,6 +32,7 @@ export default function Mobilheime() {
                     src={m.image.src}
                     alt={m.image.alt}
                     fill
+                    priority
                     sizes="(max-width:768px) 100vw, 33vw"
                     className="object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-110"
                   />

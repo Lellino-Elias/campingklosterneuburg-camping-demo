@@ -191,7 +191,7 @@ const campingklosterneuburg: CampsiteConfig = {
     categories: [
       { id: "stellplatz", label: "Wohnwagen & Wohnmobil", perNight: 35, perExtraGuest: 12 },
       { id: "zelt", label: "Zeltplatz", perNight: 35, perExtraGuest: 12 },
-      { id: "mobilheim", label: "Komfort-Mobilheim", perNight: 89, perExtraGuest: 12 },
+      { id: "mobilheim", label: "Komfort-Mobilheim", perNight: 109, perExtraGuest: 12 },
     ],
   },
 
